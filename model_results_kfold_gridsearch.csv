@@ -1,0 +1,2 @@
+Model,RMSE,MAE,MSE,R2,CV_Best_RMSE,Best_Params
+XGBoost,0.86418856765544,0.6992559260424962,0.7468218804663611,0.26411453475687885,0.8651693408054693,"{'colsample_bytree': 1.0, 'learning_rate': 0.05, 'max_depth': 7, 'min_child_weight': 5, 'n_estimators': 300, 'subsample': 0.7}"
