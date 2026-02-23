@@ -1,0 +1,5 @@
+# Local virtual environment
+.venv/
+
+# Large local dataset
+games_march2025_cleaned.csv
